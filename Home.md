@@ -9,7 +9,7 @@ The program is as secure as the chat partners protect their private RSA keys.<br
 Conversation partners must exchange their public RSA keys with each other.
 
 RSA keys are used to encrypt data at the connection stage.<br>
-Later, symmetrical algorithms (blowfish, ghost, 3-way) are used, whose keys are generated for the use of the established session.<br>
+Later, symmetrical algorithms (blowfish, gost, 3-way) are used, whose keys are generated for the use of the established session.<br>
 Later, RSA keys are used to make digital signatures.<br>
 Encryption of sent content takes place in 3 stages: EDE (encryption-decryption-encryption) in which each algorithm uses a different (for the duration of the session) random key.<br>
 
