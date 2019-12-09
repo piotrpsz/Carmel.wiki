@@ -15,5 +15,11 @@ Encryption of sent content takes place in 3 stages: EDE (encryption-decryption-e
 
 Of course, there are several ways to check security while sending messages (ID blocks, message IDs, checking the time between sending a message and confirming its receipt, etc.)
 
+To establish a connection, one partner acts as a server, the other as a client. The client must connect to the server.
 
-![](Carmel/img/start_client.png)
+### Server:
+![server](https://github.com/piotrpsz/Carmel/blob/master/img/start_server.png)
+
+
+### Client:
+![client](https://github.com/piotrpsz/Carmel/blob/master/img/start_client.png)
