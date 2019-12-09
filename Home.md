@@ -28,6 +28,8 @@ Important: the program uses two ports (two connections will be established), the
 All this data should be provided to the client.<br>
 It's best to copy it to the clipboard (copy button) and paste it into e.g. an E-Mail.
 
+After sending the data to the client, the messenger starts working after pressing the start button
+
 ### Client:
 To run the program as a client from the program menu select 'Connect to ...'.<br>
 The following dialog will appear:<br>
@@ -35,3 +37,6 @@ The following dialog will appear:<br>
 ![client](https://github.com/piotrpsz/Carmel/blob/master/img/start_client.png)
 
 The user must enter the data shared on the server side. It can be done by entering the data manually or copied from the clipboard (copy button) to which it was copied, e.g. from E-Mail.
+
+After entering the server data, the messenger starts working after pressing the start button.
+
