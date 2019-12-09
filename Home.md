@@ -26,10 +26,12 @@ The following dialog will appear:<br>
 The dialogue shows the data that will be used during the connection. The user can change the port on which he will wait for connection and the pin which has been initially randomly generated.
 Important: the program uses two ports (two connections will be established), the one given in the dialog and the next one (+1).<br>
 All this data should be provided to the client.<br>
-It's best to copy it to the clipboard (copy button) and paste it into an E-Mail.
+It's best to copy it to the clipboard (copy button) and paste it into e.g. an E-Mail.
 
 ### Client:
 To run the program as a client from the program menu select 'Connect to ...'.<br>
 The following dialog will appear:<br>
 
 ![client](https://github.com/piotrpsz/Carmel/blob/master/img/start_client.png)
+
+The user must enter the data shared on the server side. It can be done by entering the data manually or copied from the clipboard (copy button) to which it was copied, e.g. from E-Mail.
