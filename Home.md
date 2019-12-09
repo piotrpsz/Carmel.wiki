@@ -18,8 +18,16 @@ Of course, there are several ways to check security while sending messages (ID b
 To establish a connection, one partner acts as a server, the other as a client. The client must connect to the server.
 
 ### Server:
+To run the program as a server from the program menu select 'Wait for connection ...'.<br>
+The following dialog will appear:<br>
+
 ![server](https://github.com/piotrpsz/Carmel/blob/master/img/start_server.png)
 
+The dialogue shows the data that will be used during the connection. The user can change the port on which he will wait for connection and the pin which has been initially randomly generated.
+Important: the program uses two ports (two connections will be established), the one given in the dialog and the next one (+1).
 
 ### Client:
+To run the program as a client from the program menu select 'Connect to ...'.<br>
+The following dialog will appear:<br>
+
 ![client](https://github.com/piotrpsz/Carmel/blob/master/img/start_client.png)
