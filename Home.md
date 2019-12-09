@@ -14,3 +14,6 @@ Later, RSA keys are used to make digital signatures.<br>
 Encryption of sent content takes place in 3 stages: EDE (encryption-decryption-encryption) in which each algorithm uses a different (for the duration of the session) random key.<br>
 
 Of course, there are several ways to check security while sending messages (ID blocks, message IDs, checking the time between sending a message and confirming its receipt, etc.)
+
+
+![](Carmel/img/start_client.png)
