@@ -11,7 +11,7 @@ Conversation partners must exchange their public RSA keys with each other.
 The program uses RSA keys generated in the application. The generated keys in the form of 'pem' files are saved in the __~/.carmel/rsa_keys__ directory. The files have names beginning with the username. There can be only one private key in this directory - the username will be determined on the basis of the private key file name, and many public keys - the keys of our chat partners. Any public key file received (securely) from a partner should be copied to this directory.
 
 RSA keys are used to encrypt data at the connection stage.<br>
-Later, symmetrical algorithms (Blowfish, Gost, 3-way) are used, whose keys are generated for the use of the established session, and RSA keys are used to make digital signatures.<br>
+Later, symmetrical algorithms (Blowfish, Gost, 3-way) are used, whose keys are generated for the use of the established session, and RSA keys are used to make/check digital signatures.<br>
 
 Encryption of sent content takes place in 3 stages: EDE (encryption-decryption-encryption) in which each algorithm uses a different (for the duration of the session) random key.
 Each of the encryption algorithms used uses random keys with the allowed maximum length.<br>
