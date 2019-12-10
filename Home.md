@@ -25,6 +25,10 @@ The following dialog will appear:<br>
 
 The dialogue shows the data that will be used during the connection. The user can change the port on which he will wait for connection and the pin which has been initially randomly generated.
 Important: the program uses two ports (two connections will be established), the one given in the dialog and the next one (+1).<br>
+
+The user can choose whether he wants to use the application on a local network or on the Internet (use the checkbox with the description Internet). If the Internet is selected and the user is behind a router, be aware that both used ports must be open on the router (they must forward network traffic on those ports to the computer).
+
+
 All this data should be provided to the client.<br>
 It's best to copy it to the clipboard (copy button) and paste it into e.g. an E-Mail.
 
