@@ -51,3 +51,8 @@ The user must enter the data shared on the server side. It can be done by enteri
 
 After entering the server data, the messenger starts working after pressing the start button.
 
+### Chat:
+When the connection is established, a new window will appear in which we can continue the conversation:<br>
+
+![chat](https://github.com/piotrpsz/Carmel/blob/master/img/chat.png)
+
