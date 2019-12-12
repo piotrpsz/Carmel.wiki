@@ -15,10 +15,13 @@ If you want to run the application as other user than the default, start the app
 
 
 RSA keys are used to encrypt data at the connection stage.<br>
-Later, symmetrical algorithms (Blowfish, Gost, 3-way) are used, whose keys are generated for the use of the established session, and RSA keys are used to make/check digital signatures.<br>
+Later, symmetrical algorithms (Blowfish, Gost, 3-Way) are used, whose keys are generated for the use of the established session, and RSA keys are used to make/check digital signatures.<br>
 
 Encryption of sent content takes place in 3 stages: EDE (encryption-decryption-encryption) in which each algorithm uses a different (for the duration of the session) random key.
 Each of the encryption algorithms used uses random keys with the allowed maximum length.<br>
+Blowfish - used in ECB mode with randomly generated IV vector,<br>
+Gost     - used in CBC mode,<br>
+3-Way    - used in ECB mode with randomly generated IV vector,<br>
 
 Of course, there are several ways to check security while sending messages (ID blocks, message IDs, checking the time between sending a message and confirming its receipt, etc.)
 
