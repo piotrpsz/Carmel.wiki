@@ -10,7 +10,7 @@ Conversation partners must exchange their public RSA keys with each other.
 
 The program uses RSA keys generated in the application. The generated keys in the form of 'pem' files are saved in the __~/.carmel/rsa_keys__ directory. The files have names beginning with the username. There can be only one private key in this directory - the username will be determined on the basis of the private key file name, and many public keys - the keys of our chat partners. Any public key file received (securely) from a partner should be copied to this directory.
 
-If you want to run the application as other user than the default, start the application as follows:<br>
+If you want to run the application as other user than the default (as marcus for example) start the application as follows:<br>
 **USEDIR=marcus ./carmel** (when app was build with _go build -o carmel main.go_)
 
 
